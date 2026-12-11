@@ -136,7 +136,7 @@ dagger-dagger = { module = "com.google.dagger:dagger", version.ref = "dagger" }
 desugar_jdk_libs = { module = "com.android.tools:desugar_jdk_libs", version.ref = "desugar_jdk_libs" }
 google-analytics = "com.google.firebase:firebase-analytics-ktx:22.0.0"
 google-crashlytics = "com.google.firebase:firebase-crashlytics-ktx:19.0.0"
-google-crashlyticsGradle = "com.google.firebase:firebase-crashlytics-gradle:3.0.0"
+google-crashlyticsGradle = "com.google.firebase:firebase-crashlytics-gradle:3.0.8"
 google-gmsGoogleServices = "com.google.gms:google-services:4.4.1"
 google-material = "com.google.android.material:material:1.12.0"
 google-firebase-bom = "com.google.firebase:firebase-bom:33.0.0"
